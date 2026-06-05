@@ -177,7 +177,32 @@ canvas {
   <div id="game-container">
   <canvas id="game"></canvas>
   <div id="ui">
-
+    <div>🏆 <span id="score">0</span></div>
+    <div>❤️ <span id="lives">3</span></div>
+    <div>👾 <span id="enemies">20</span></div>
+    <div>📊 Lv.<span id="level">1</span></div>
+    <div id="p1-label" style="display:none">🟢 P1</div>
+    <div id="p2-label" style="display:none">🔵 P2</div>
+  </div>
+  <div id="game-over">
+    <div id="go-text">GAME OVER</div>
+    <button id="restart-btn">重新开始</button>
+  </div>
+  <div id="mode-select">
+    <h1>🎮 坦克大战</h1>
+    <p>Tank Battle</p>
+    <button id="mode-1p">👤 单人模式</button>
+    <button id="mode-2p">👥 双人模式</button>
+    <div class="controls-info">
+      <div><b>玩家1:</b> <span>W A S D</span> 移动 · <span>空格/J</span> 射击</div>
+      <div><b>玩家2:</b> <span>↑ ← ↓ →</span> 移动 · <span>Enter</span> 射击</div>
+      <div style="margin-top:8px;color:#aaa;">💡 击毁道具箱获得特殊能力！</div>
+    </div>
+  </div>
+  <div id="powerup-display">
+    <div id="pu-icon-1" class="powerup-icon">⭐ 加速</div>
+    <div id="pu-icon-2" class="powerup-icon">🛡️ 护盾</div>
+    <div id="pu-icon-3" class="powerup-icon">💥 全屏</div>
   </div>
   <div id="sidebar">
     <div class="info-block">
